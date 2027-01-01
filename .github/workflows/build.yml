@@ -214,7 +214,6 @@ jobs:
           mkdir -p /tmp/wheels
           python -m pip wheel --no-build-isolation --no-deps -w /tmp/wheels . \
             -Csetup-args=--cross-file=/tmp/cross.txt \
-            -Csetup-args=-Dblas=openblas \
             2>&1 | tail -120
           ls -lh /tmp/wheels/
 
